@@ -33,3 +33,8 @@ lcd_rotate=2
 # pico2wave -w test.wav -l=en-GB "I'm sorry, Dave. I cannot do that."
 # aplay test.wav 
 ```
+
+### Setup Snowball MIC in ALSA
+```
+https://wolfpaulus.com/journal/embedded/raspberrypi2-sr/
+```
