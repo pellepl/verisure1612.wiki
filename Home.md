@@ -17,7 +17,7 @@ lcd_rotate=2
 
 ```
 # sudo rm /etc/ssh/ssh_host_*
-# dpkg-reconfigure openssh-server
+# sudo dpkg-reconfigure openssh-server
 ```
 
 ### DNS
