@@ -38,6 +38,7 @@ lcd_rotate=2
 ### Setup Snowball MIC in ALSA
 ```
 https://wolfpaulus.com/journal/embedded/raspberrypi2-sr/
-exempel model
+example model
 http://www.speech.cs.cmu.edu/tools/product/1481552354_32667/
+add to command line: -adcdev plughw:0
 ```
