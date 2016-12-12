@@ -40,5 +40,5 @@ lcd_rotate=2
 https://wolfpaulus.com/journal/embedded/raspberrypi2-sr/
 example model
 http://www.speech.cs.cmu.edu/tools/product/1481552354_32667/
-add to command line: -adcdev plughw:0 -nfft 512 -inmic yes
+add to command line: -adcdev plughw:0 -nfft 512 -inmic yes -agc max
 ```
