@@ -26,3 +26,10 @@ lcd_rotate=2
 ```
 
 127.0.0.1 -> 8.8.8.8
+
+### Computer speech
+```
+# sudo apt-get install libttspico-utils 
+# pico2wave -w test.wav -l=en-GB "I'm sorry, Dave. I cannot do that."
+# aplay test.wav 
+```
