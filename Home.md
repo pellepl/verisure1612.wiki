@@ -32,6 +32,7 @@ lcd_rotate=2
 # sudo apt-get install libttspico-utils 
 # pico2wave -w test.wav -l=en-GB "I'm sorry, Dave. I cannot do that."
 # aplay test.wav 
+# --- supported languages pico: en-US, en-GB, de-DE, es-ES, fr-FR. it-IT
 ```
 
 ### Setup Snowball MIC in ALSA
