@@ -1,5 +1,3 @@
-Janne rulez .. not so much..
-
 ### Display connection
 [rpi display - connecting](https://www.raspberrypi.org/blog/the-eagerly-awaited-raspberry-pi-display/)
 
@@ -50,3 +48,6 @@ pocketsphinx_continuous -hmm /usr/local/share/pocketsphinx/model/en-us/en-us -lm
 Performance difference Pi2B and Pi3
 http://cmusphinx.sourceforge.net/2016/06/should-you-select-raspberry-pi-3-or-raspberry-pi-b-for-cmusphinx/
 ```
+
+### Sparkfun mic datasheet
+[sheet of data](http://media.digikey.com/pdf/Data%20Sheets/Sparkfun%20PDFs/SoundDetector_HookupGuide.pdf)
