@@ -45,7 +45,7 @@ Example line:
 pocketsphinx_continuous -hmm /usr/local/share/pocketsphinx/model/en-us/en-us -lm 4871.lm -dict 4871.dic -samprate 16000 -inmic yes -adcdev plughw:0 -nfft 512 -logfn /dev/null
 ```
 
-### Setup Snowball MIC in ALSA
+### Performance difference Pi2B and Pi3
 ```
 Performance difference Pi2B and Pi3
 http://cmusphinx.sourceforge.net/2016/06/should-you-select-raspberry-pi-3-or-raspberry-pi-b-for-cmusphinx/
