@@ -57,3 +57,8 @@ http://cmusphinx.sourceforge.net/2016/06/should-you-select-raspberry-pi-3-or-ras
 Run manually: start-pulseaudio-x11
 Test: pactl stat
 ```
+
+### Amazon Echo Dot teardown
+```
+https://www.ifixit.com/Teardown/Amazon+Echo+Dot+Teardown/61304
+```
