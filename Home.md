@@ -51,3 +51,9 @@ http://cmusphinx.sourceforge.net/2016/06/should-you-select-raspberry-pi-3-or-ras
 
 ### Sparkfun mic datasheet
 [sheet of data](http://media.digikey.com/pdf/Data%20Sheets/Sparkfun%20PDFs/SoundDetector_HookupGuide.pdf)
+
+### Pulseaudio does not autostart
+```
+Run manually: start-pulseaudio-x11
+Test: pactl stat
+```
